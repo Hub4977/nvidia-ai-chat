@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: nvidia-ai-chat
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn ai_chat_cloud:app --bind 0.0.0.0:$PORT --workers 1 --timeout 120
+    envVars:
+      - key: NVIDIA_API_KEY
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.11.6"
+    plan: free

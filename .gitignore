@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.exe
+*.dll
+upload_tmp/
+chat_history/
+users.json
+payments.json
+stats.json
+.DS_Store

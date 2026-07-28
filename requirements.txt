@@ -1,0 +1,6 @@
+flask==3.1.1
+gunicorn==23.0.0
+openai==1.93.0
+httpx==0.28.1
+pydub==0.25.1
+SpeechRecognition==3.14.2
